@@ -25,7 +25,7 @@ const stdArr = [
     contact: "9876543210",
     stdid: "a1b2c3d4-1a2b-4c5d-9e10-111213141516"
   },
-  {
+  { 
     fname: "Shivraj",
     lname: "Pathade",
     email: "shivrajpathade14@gmail.com",
@@ -116,7 +116,7 @@ function onRemove(eve){
   if(getconfirm){
     //remove in database means array
     let getindex=stdArr.findIndex(i=>i.stdid===REMOVE_ID)
-    let std=stdArr.splice(getindex, 1)
+    let stdArr=stdArr.splice(getindex, 1)
     //remove in ui
     eve.closest('tr').remove()
     //now set sr.no
@@ -137,7 +137,6 @@ function onEdit(eve){
 
   let EDIT_OBJ=stdArr.find((arr)=>arr.stdid === EDIT_ID)
 
-
   fname.value=EDIT_OBJ.fname;
   lname.value=EDIT_OBJ.lname;
   email.value=EDIT_OBJ.email;
@@ -150,7 +149,7 @@ function onEdit(eve){
 }
 //update the data into the array as well as UI
 function onUpdatebtn(eve){
-  cl("cc")
+  // cl("cc")
   let UPDATE_OBJ={
     fname :  fname.value,
      lname : lname.value,
